@@ -2,7 +2,7 @@
 # Python >= 3.10 recommended
 
 # ── Audio / Video Acquisition ──
-yt-dlp>=2025.11.12
+yt-dlp[default]
 pydub>=0.25.1
 ffmpeg-python>=0.2.0
 
@@ -41,4 +41,4 @@ python-dotenv>=1.0.0
 numpy>=1.26.0
 tqdm>=4.66.0
 requests>=2.32.0
-langchain-chroma
+langchain-chroma>=0.1.0
